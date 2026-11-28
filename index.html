@@ -7,7 +7,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Shivam Himatsingka — Systems &amp; Native Software Developer</title>
   <meta name="description" content="Portfolio of Shivam Himatsingka, a systems and native app developer in India building lightweight software in Swift, C++, Kotlin, and Python." />
-  <meta name="keywords" content="Shivam Himatsingka, SwiftDrop, Conduit, Plugin Lens, Graphical Calculator, offline AI, Meterbar, FiveK, Chromesthesia, macOS developer, Swift, systems programming, open source" />
+  <meta name="keywords" content="Shivam Himatsingka, SwiftDrop, Conduit, Overdub Studio, Resonance, AccessMac, Plugin Lens, Graphical Calculator, offline AI, Meterbar, FiveK, Chromesthesia, macOS developer, Swift, systems programming, open source" />
   <meta name="author" content="Shivam Himatsingka" />
   <meta name="theme-color" content="#0d1117" />
   <link rel="canonical" href="https://shivamhimatsingka.github.io/" />
@@ -139,6 +139,8 @@
     .glyph { font-size: 4rem; filter: drop-shadow(0 6px 14px rgba(0,0,0,.3)); }
     .card.featured { grid-column: 1 / -1; }
     .card.featured .media { aspect-ratio: 16 / 7; }
+    .card.featured .media.banner { aspect-ratio: 16 / 5; }
+    div.card:hover { transform: none; border-color: var(--border); box-shadow: none; }
     .card.featured .media img[src*=conduit] { object-position: top; }
     .card.featured .card-title { font-size: 1.3rem; }
     .stack { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 1rem; }
@@ -207,6 +209,15 @@
             <div class="tags"><span class="tag">Swift</span><span class="tag">Core Audio</span><span class="tag">AppKit</span><span class="tag">Audio driver</span></div>
           </div>
         </a>
+        <div class="card  featured">
+          <div class="media banner" style="background:linear-gradient(135deg,#141e30,#35577d)"><span class="glyph">🎛️</span></div>
+          <div class="card-body">
+            <div class="card-title">Overdub Studio</div>
+            <p>A free digital audio workstation for macOS. Records and edits audio and MIDI, hosts AU and VST3 plug-ins, and opens sessions from Reaper and DAWproject. Multi-core real-time audio engine, piano roll, mixer with eleven built-in effects, automation, and auto-players that write their own parts.</p>
+            <div class="tags"><span class="tag">C++20</span><span class="tag">JUCE</span><span class="tag">AU</span><span class="tag">VST3</span><span class="tag">Private repo</span></div>
+          </div>
+        </div>
+
         <a class="card" href="https://github.com/ShivamHimatsingka/PluginLens">
           <div class="media"><img src="img/pluginlens.jpg" width="1400" height="765" alt="Plugin Lens table of a Logic Pro project's plugins" loading="lazy" style="object-position:center" /></div>
           <div class="card-body">
@@ -215,6 +226,24 @@
             <div class="tags"><span class="tag">Swift</span><span class="tag">SwiftUI</span><span class="tag">Audio Units</span><span class="tag">12+ DAWs</span></div>
           </div>
         </a>
+        <div class="card">
+          <div class="media banner" style="background:linear-gradient(135deg,#0f9b8e,#1d4e89)"><span class="glyph">🎚️</span></div>
+          <div class="card-body">
+            <div class="card-title">Resonance</div>
+            <p>Room-acoustics measurement for macOS that needs no calibrated microphone. Measures your room with the built-in mic, finds bass-mode problems and reverb, generates a cut-only EQ, then proves the result by re-measuring. Includes a Metal GPU wave sandbox; about 3 MB and fully offline.</p>
+            <div class="tags"><span class="tag">Swift</span><span class="tag">SwiftUI</span><span class="tag">Metal</span><span class="tag">Accelerate</span><span class="tag">Private repo</span></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="media banner" style="background:linear-gradient(135deg,#a8324a,#5b2a86)"><span class="glyph">🗃️</span></div>
+          <div class="card-body">
+            <div class="card-title">AccessMac</div>
+            <p>Native macOS alternative to Microsoft Access that opens and saves real .accdb and .mdb files, offline. Table, query, form, report and macro designers, relationships enforced with SQLite foreign keys, and Access files read and written through Jackcess.</p>
+            <div class="tags"><span class="tag">Swift</span><span class="tag">SwiftUI</span><span class="tag">SQLite</span><span class="tag">Private repo</span></div>
+          </div>
+        </div>
+
         <a class="card" href="https://github.com/ShivamHimatsingka/Meterbar">
           <div class="media"><img src="img/meterbar.jpg" width="984" height="1400" alt="Meterbar menu bar readouts and CPU popup" loading="lazy" style="object-position:top" /></div>
           <div class="card-body">
