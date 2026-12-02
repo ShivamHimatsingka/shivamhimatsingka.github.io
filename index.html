@@ -7,7 +7,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Shivam Himatsingka — Systems &amp; Native Software Developer</title>
   <meta name="description" content="Portfolio of Shivam Himatsingka, a systems and native app developer in India building lightweight software in Swift, C++, JavaScript, Kotlin, and Python." />
-  <meta name="keywords" content="Shivam Himatsingka, SwiftDrop, Conduit, Chess Next, Overdub Studio, Pocket Surface, Resonance, AccessMac, Plugin Lens, Graphical Calculator, offline AI, Meterbar, FiveK, Chromesthesia, macOS developer, Swift, systems programming, open source" />
+  <meta name="keywords" content="Shivam Himatsingka, SwiftDrop, Conduit, Chess Next, Overdub Studio, Pocket Surface, KeyLight, Resonance, AccessMac, Plugin Lens, Graphical Calculator, offline AI, Meterbar, FiveK, Chromesthesia, macOS developer, Swift, systems programming, open source" />
   <meta name="author" content="Shivam Himatsingka" />
   <meta name="theme-color" content="#0d1117" />
   <link rel="canonical" href="https://shivamhimatsingka.github.io/" />
@@ -243,21 +243,21 @@
           </div>
         </a>
 
+        <a class="card featured" href="https://github.com/ShivamHimatsingka/Resonance">
+          <div class="media"><img src="img/resonance-3d.jpg" width="1400" height="891" alt="Resonance 3-D room view with speakers, sofa, panels and the standing wave painted on the surfaces" loading="lazy" /></div>
+          <div class="card-body">
+            <div class="card-title">Resonance</div>
+            <p>Room-acoustics measurement for macOS that needs no calibrated microphone. Measures your room with the built-in mic, finds bass-mode problems and reverb, generates a cut-only EQ, then proves the result by re-measuring. A GPU 3-D acoustic simulation of your actual room lets you test panels and bass traps before buying; about 4 MB and fully offline.</p>
+            <div class="tags"><span class="tag">Swift</span><span class="tag">SwiftUI</span><span class="tag">Metal</span><span class="tag">Accelerate</span></div>
+          </div>
+        </a>
+
         <a class="card" href="https://github.com/ShivamHimatsingka/PluginLens">
           <div class="media"><img src="img/pluginlens.jpg" width="1400" height="765" alt="Plugin Lens table of a Logic Pro project's plugins" loading="lazy" style="object-position:center" /></div>
           <div class="card-body">
             <div class="card-title">Plugin Lens</div>
             <p>Lists every plugin a DAW project uses, with the version it was saved with against what is installed now. Reads Logic Pro, MainStage, Ableton Live, REAPER, FL Studio, Pro Tools, Cubase, Nuendo, Bitwig, Studio One and more. Built by reverse-engineering each DAW's project format; read-only and offline.</p>
             <div class="tags"><span class="tag">Swift</span><span class="tag">SwiftUI</span><span class="tag">Audio Units</span><span class="tag">12+ DAWs</span></div>
-          </div>
-        </a>
-
-        <a class="card" href="https://github.com/ShivamHimatsingka/Resonance">
-          <div class="media"><img src="img/resonance-3d.jpg" width="1400" height="891" alt="Resonance 3-D room view with speakers, sofa, panels and the standing wave painted on the surfaces" loading="lazy" /></div>
-          <div class="card-body">
-            <div class="card-title">Resonance</div>
-            <p>Room-acoustics measurement for macOS that needs no calibrated microphone. Measures your room with the built-in mic, finds bass-mode problems and reverb, generates a cut-only EQ, then proves the result by re-measuring. A GPU 3-D acoustic simulation of your actual room lets you test panels and bass traps before buying; about 4 MB and fully offline.</p>
-            <div class="tags"><span class="tag">Swift</span><span class="tag">SwiftUI</span><span class="tag">Metal</span><span class="tag">Accelerate</span></div>
           </div>
         </a>
 
@@ -307,23 +307,32 @@
         </a>
 
         <a class="card" href="https://github.com/ShivamHimatsingka/MIDI_Footcontroller_Arduino_ProMicro">
-          <div class="media banner" style="background:linear-gradient(135deg,#f12711,#f5af19)"><span class="glyph">🎸</span></div>
+          <div class="media"><img src="img/midi-configurator.jpg" width="1400" height="972" alt="MIDI Footcontroller web configurator in demo mode with eight footswitch panels" loading="lazy" style="object-position:top" /></div>
           <div class="card-body">
             <div class="card-title">MIDI Footcontroller</div>
-            <p>Driver-free, class-compliant 8-button USB MIDI foot controller for guitar rigs and DAWs, with hardware debounce and configurable Program Change / Control Change messages.</p>
-            <div class="tags"><span class="tag">C++</span><span class="tag">ATmega32U4</span><span class="tag">USB MIDI</span></div>
+            <p>Driver-free, class-compliant 8-button USB MIDI foot controller for guitar rigs and DAWs, with a browser-based configurator. Set each footswitch to Program Change, CC or Note modes over Web MIDI, watch a live MIDI monitor, and save settings to the board's EEPROM, with no code changes.</p>
+            <div class="tags"><span class="tag">C++</span><span class="tag">ATmega32U4</span><span class="tag">USB MIDI</span><span class="tag">Web MIDI</span></div>
+          </div>
+        </a>
+
+        <a class="card" href="https://github.com/ShivamHimatsingka/KeyLight">
+          <div class="media banner" style="background:linear-gradient(135deg,#2a2f3a,#0d0f14)"><img class="icon" src="img/keylight-logo.svg" width="96" height="96" alt="KeyLight logo" loading="lazy" /></div>
+          <div class="card-body">
+            <div class="card-title">KeyLight</div>
+            <p>Control a MacBook's keyboard backlight with ⌘F1 / ⌘F2, including hold-to-repeat and the native brightness HUD. A ~50 KB plain-C background agent using about 2.5 MB of RAM and 0% CPU at rest, replacing a Karabiner-Elements setup with no driver or virtual keyboard.</p>
+            <div class="tags"><span class="tag">C</span><span class="tag">macOS</span><span class="tag">launchd</span></div>
           </div>
         </a>
       </div>
 
       <h2 id="stack">Technical stack</h2>
       <div class="stack">
-        <div><h3>Apple &amp; Systems</h3><p>Swift, AppKit, SwiftUI, Metal, ScreenCaptureKit, VideoToolbox, Core Audio (HAL drivers, Process Taps), Accelerate, CoreMIDI, IOKit / SMC, launchd</p></div>
+        <div><h3>Apple &amp; Systems</h3><p>Swift, AppKit, SwiftUI, Metal, ScreenCaptureKit, VideoToolbox, Core Audio (HAL drivers, Process Taps), Accelerate, CoreMIDI, IOKit / SMC, launchd agents in plain C</p></div>
         <div><h3>Audio &amp; DSP</h3><p>C++20 and JUCE, AU / VST3 hosting, FFT and sweep deconvolution, room acoustics, MIDI / MPE, Network MIDI</p></div>
         <div><h3>Web &amp; Graphics</h3><p>JavaScript (ES modules, no build step), WebGL2, GLSL, Stockfish WASM, Firebase, offline PWAs</p></div>
         <div><h3>Cross-platform &amp; Networking</h3><p>Kotlin (Jetpack Compose), C# / .NET 8, Bluetooth LE, AWDL / Wi-Fi Direct, TLS</p></div>
         <div><h3>Data &amp; Formats</h3><p>SQLite, Microsoft Access files via Jackcess, reverse-engineered DAW project formats</p></div>
-        <div><h3>Embedded &amp; Scientific</h3><p>C++ (Arduino / ATmega32U4), Python (NumPy, SymPy, PySide6, PyQtGraph)</p></div>
+        <div><h3>Embedded &amp; Scientific</h3><p>C++ (Arduino / ATmega32U4), Web MIDI, Python (NumPy, SymPy, PySide6, PyQtGraph)</p></div>
       </div>
     </main>
 
